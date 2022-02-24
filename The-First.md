@@ -150,7 +150,7 @@ Sean yang sudah sangat bernafsu setelah di goda Jian.
 
 "Jian, I want you" ucap Sean yang sudah dibakar nafsu dan ingin menerkam Jian sekarang
 
-"yes, I'm yours" Sean kini telah melancarkan aksinya untuk menciptakan banyak cupangan pada tubuh Jian.
+"yes, I'm yours" mendengar jawaban Jian Sean kini telah melancarkan aksinya untuk menciptakan banyak cupangan pada tubuh Jian.
 
 Sean menghisap leher Jian menimbulkan banyak tanda kepemilikan dari Sean warnanya merah keunguan tercetak jelas dikulit dileher Jian yang putih.
 
