@@ -40,7 +40,7 @@ Tangan Sean masih setia di pinggang Jian selama Jian bercerita.
 
 Sean yang gemas melihat Jian bercerita dan membuat bibir Jian dimaju-majukan akhirnya Sean mengecup bibir Jian. 
 
-![kiss]()
+![kiss](https://github.com/daisywrote/SEAN-JIAN-AU-UNIVERSE/blob/09e5cd1e60a9d85efef22695e249eec123123be9/ebe80bb88071c48db05a75b1c949fe47.jpg)
 
 "ihh om Sean kalau ada yang lihat bagaimana" ucap Jian malu menyembunyikan wajahnya diceruk leher Sean.
 
@@ -70,9 +70,9 @@ keduanya memakan makanan yang sudah bi Inah siapkan untuk makan malam. Setelah m
 
 "Jian mau mandi dulu nanti Jian ke kamar om Sean okeii" ucap Jian kini berlalu meninggalkan Sean di ruang tamu sebelum Sean menuju kamarnya sendiri.
 
-Selesai mandi Jian sudah menggunakan kaos hitam dan celana kain sepaha tidak lupa memakai bando kucing sesuai request Sean tadi sore.
+Selesai mandi Jian sudah menggunakan kaos putih dan celana kain sepaha tidak lupa memakai bando kucing sesuai request Sean tadi sore.
 
-![cosplay cat]()
+![cosplay cat](https://github.com/daisywrote/SEAN-JIAN-AU-UNIVERSE/blob/09e5cd1e60a9d85efef22695e249eec123123be9/8a83db6717f406e3232801c56da64f7f.jpg)
 
 Jian melangkahkan kakinya menuju kamar Sean.
 
@@ -148,11 +148,14 @@ Setelah ciuman keduanya terlepas, terciptalah benang saliva tipis di antara bela
 
 Sean yang sudah sangat bernafsu setelah di goda Jian.
 
-"om Sean, would you be my first?" tatap Jian dengan mata berbinarnya
+"Jian, I want you" ucap Sean yang sudah dibakar nafsu dan ingin menerkam Jian sekarang
 
-"yes, i will" Sean kini telah melancarkan aksinya untuk menciptakan banyak cupangan pada tubuh Jian.
+"yes, I'm yours" Sean kini telah melancarkan aksinya untuk menciptakan banyak cupangan pada tubuh Jian.
 
 Sean menghisap leher Jian menimbulkan banyak tanda kepemilikan dari Sean warnanya merah keunguan tercetak jelas dikulit dileher Jian yang putih.
+
+![hickey](https://github.com/daisywrote/SEAN-JIAN-AU-UNIVERSE/blob/6dbde1359d14eaa3663867ba0dcbc28b6755c616/6e127d639f1a11931cbb320c105fa418.jpg)
+*anggap aja bajunya putih
 
 "mmh.. om Sean" desahan Jian perlahan keluar.
 
@@ -166,11 +169,13 @@ Desahan Jian semakin membuat birahi Sean membuncah.
 
 Sean perlahan mengangkat baju yang Jian kenakan, kemudian melepasnya dan melemparnya sembarang arah. 
 
+![lepasbaju](https://github.com/daisywrote/SEAN-JIAN-AU-UNIVERSE/blob/6dbde1359d14eaa3663867ba0dcbc28b6755c616/b52425971d06c3eaab461785ab16583c.jpg)
+
 Tangan Sean mulai memasuki celana Jian dan menggesek kepunyaan Jian dengan tangannya.
 
-"aahh.. om.. om.. Sean.. ahh emh kenah..pa rasanya begini" desahan Jian mulai keluar kembali setelah di rangsang Sean.
+"aahh.. om.. om.. Sean.. ahh emh kenah..pa rasanya sangat enak" desahan Jian mulai keluar kembali setelah di rangsang Sean.
 
-Celana Jian juga kini telah di lepas oleh Sean.
+Celana Jian yang sedikit basah karna percum yang dikeluarkannya karena ulah Sean yang terus memberinya rangsangan juga kini telah di lepas oleh Sean.
 
 Kini Jian benar-benar polos dihadapannya tanpa sehalai benang pun.
 
@@ -194,7 +199,7 @@ Sean kembali melanjutkan permainan mereka.
 
 Sean mulai mempermainkan puting Jian. desahan Jian yang tidak tertahankan kini memenuhi isi kamar Sean.
 
-Desahan Jian sebenarnya sedikit tembus dari kamar Sean membuat para pegawai yang memdengar itu buru-buru keluar rumah daripada ketahuan Sean mendengar desahan aden Jian.
+Desahan Jian sebenarnya sedikit menembus dinding kamar Sean membuat para pegawai yang memdengar itu buru-buru keluar rumah daripada ketahuan Sean mendengar desahan aden Jian.
 
 Kini Sean melepas seluruh pakaian yang ia gunakan agar sama dengan Jian. 
 
@@ -206,7 +211,7 @@ Jian terkejut melihat kepemilikan Sean yang lebih besar dari miliknya sudah mene
 
 Jian terlihat ragu melakukannya tapi karena Jian sudah penasaran dia mulai melakukannya sesuai arahan Sean.
 
-Jian berlutut dihadapan Sean, wajah Jian tepat berada didepan penis Sean kemudian Jian mengulum penis Sean, menjilatinya dan mengemutnya seperti sedang memakan lolipop.
+Jian turun dari kasur dan berlutut dihadapan Sean, wajah Jian tepat berada didepan penis Sean kemudian Jian mengulum penis Sean, menjilatinya dan mengemutnya seperti sedang memakan lolipop.
 
 Sean yang merasa keenakan dengan servis Jian mulai menjambak rambut Jian.
 
@@ -214,13 +219,15 @@ Sean yang merasa keenakan dengan servis Jian mulai menjambak rambut Jian.
 
 Jian mengeluarkan penis Sean dari mulutnya sesekali mengocok kejantanan Sean itu dan kembali mengulumnya.
 
-Sean merasakan putihnya akan segera keluar Sean menekan kepala Jian membuat seluruh spermanya tumpah didalam mulut Jian.
+Sean merasakan putihnya akan segera keluar Sean menekan kepala Jian membuat Jian tersedak karena penis Sean mentok didalam mulut Jian 
+
+Spermanya Sean muncat didalam mulut Jian karena Sean mengeluarkan banyak sperma membuat beberapa keluar dan tumpah dari bibir Jian.
 
 "telan itu kitten, mau jadi kucing penurut kan" ucap Sean.
 
 Jian menelan cairan yang ditumpahkan Sean dalam rongga mulutnya susah payah, rasanya sedikit asin dan lengket.
 
-Sean kembali mengangkat Jian ke atas kasur, setiap setuhan kulit mereka menciptakan suasana yang lebih panas.
+Sean kembali mengangkat Jian ke atas kasur, setiap sentuhan kulit mereka menciptakan suasana yang lebih panas.
 
 Sean mengambil lube yang ada dilaci sebelah kasurnya, lube ini masih tersegel hadiah ulang tahunnya dari Miguel.
 
@@ -239,6 +246,8 @@ Sean membuka kaki Jian lebih lebar  dan perlahan memasukkan satu jarinya keluban
 Tangan Jian menahan lengan Sean.
 
 "sakit ya baby" ucap Sean sembari mencium bibir Jian untuk mengurangi sakitnya.
+
+![kissing](https://github.com/daisywrote/SEAN-JIAN-AU-UNIVERSE/blob/816742cc2b97f1f9fdbcf1ebb69a5a0b6f0aa2e5/b8db30a80a5c47cfa6d35d00e1884d72.jpg) *ceritanya naked
 
 Ini pertama kali buat keduanya Sean harus bermain lembut agak tidak melukai bayi kecilnya. 
 
@@ -282,11 +291,15 @@ Pinggul Sean bergerak pelan menghantam lubang anal Jian mencari titik manis Jian
 
 "—I got it" ucap Sean dalam hati ketika berhasil menemukan titik manis si kitten yang nakal sudah menggodanya. 
 
+"Ahhh.. Baby sempit sekali ahh" Sean tidak kuat rasanya penisnya diremas oleh anal Jian.
+
+"mmpphh Daddyhh mentok" desah Jian saat prostatnya ditumbuk oleh penis Sean.
+
 kini Jian hanya bisa mendesahkan nama Sean kenikmatan dibawah Sean.
 
 "aah.. Daddy Sean eungh.. aah— AHHH.." desahan Jian ditengah tubrukan yang bertubi Sean lakukan pada titik manisnya.
 
-"enak kitten, hmm?" tanya Sean di atas Jian
+"enak kitten, hmm? ahh kamu sempit sekali" tanya Sean di atas Jian
 
 gerakan keduanya menciptakan decitan Kasur Sean yang terus bergetar.
 
@@ -298,23 +311,23 @@ ucapan Sean membuat tubuh Jian semakin terangsang.
 
 sambil menggenjot tubuh Jian, Sean memainkan nipple Jian. Sean kini mengulum dan mengisap kencang dada Jian seolah bayi yang sedang menyusui.
 
-"Hhngh.. ahh Daddy ini enak sekali, kitten ahh.. sukaa" ucap Jian dibarengi desahan
+"Hhngh.. ahh Daddy ini enak sekali, Daddyhh mentokin.. ahh enak.. kitten ahh.. sukaa" ucap Jian dibarengi desahan
 
 tangan Sean kini memilin dada Jian yang tidak terjamah oleh mulutnya untuk memberi rangsangan tambahan pada Jian
 
 "AHHHh.. mmphh Daddy Sean en.. akkhh enak banget" racau Jian yang masih terus di gempur Sean di bawah sana.
 
-"enak kitten? suka saya entot kayak gini? mau saya bikin enak tiap hari?" tanya Sean yang masih terus menggenjot penisnya kedalam lubang anal Jian.
+"enak kitten? suka saya entot kayak gini? suka saya bikin mentok? mau saya bikin enak tiap hari? biar kelojotan enak" tanya Sean yang masih terus menggenjot penisnya kedalam lubang anal Jian.
 
 "eungh.. ahh Mau.. baby mau tiap ahh.. hari diginiin Daddy Sean" racau Jian sambil menggeleng kenikmatan.
 
-"Jian Felicio udah jadi milik Arsean Sepenuhnya.. aahh enak banget lobang kamu kitten.. saya mau tiap hari kayak gini" ucap Sean masih terus mengeluar masukkan penisnya.
+"Jian Felicio udah jadi milik Arsean Sepenuhnya.. aahh enak banget lobang kamu kitten sempit.. saya jadi mau tiap hari kayak gini" ucap Sean masih terus mengeluar masukkan penisnya.
 
-"aahh Jian mau kayak gini terus ahh.. enak.. pakai Jian terus Hnghh ahh.. Jian suka" racau Jian.
+"aahh Jian mau kayak gini terus ahh.. enak.. Daddy pakai Jian terus Hnghh ahh.. Jian suka" racau Jian.
 
 "ahh jangan diketatin baby.. ahh penis saya rasanya sedang diperas" ucap Jian
 
-"Bayi kenapa kamu enak sekali.. ahh.. Jian punya saya.. cuma saya yang bisa masukin Jian gini" ucap Sean
+"Bayi kenapa kamu enak sekali.. ahh.. Jian punya saya.. cuma saya yang bisa masukin Jian gini, cuma saya yang boleh bikin Jian mendesah keenakan" ucap Sean
 
 "aahh iya! iya! Jian punya Daddy Sean. Jian ahhh Jian cuma angghh boleh dipakai Daddy ngghh" ucap Jian terengah-engah.
 
@@ -326,9 +339,9 @@ tangan Sean kini memilin dada Jian yang tidak terjamah oleh mulutnya untuk membe
 
 "Tunggu saya kitten, saya juga mau cum, kita keluarin bersama ya Jian" genjotan Sean semakin dalam dan dengan tempo cepat.
 
-"saya keluarin didalam gapapa?" tanya Sean.
+"saya keluarin didalam ya cantik?" tanya Sean.
 
-"ahhh iya ahh keluarin didalam Jian aja Daddyyg" kata Jian.
+"ahhh iya ahh keluarin didalam Jian Daddyy.. Nghh Jian mau hamil anak Daddy" kata Jian.
 
 Tempo genjotan Sean semakin cepat hingga..
 
