@@ -12,7 +12,7 @@ Kehidupan kucing kecil yang malang itu adalah judul lakon minggu ini.
 
 Jian yang diamanahi berperan sebagai kucing sudah mengenakan bando kucing.
 
-poto(bntr)
+![jianmeow1](https://github.com/daisywrote/SEAN-JIAN-AU-UNIVERSE/blob/a0432c25dda4f6a1caa164f39208a018a2b222b5/5c9b1ae892a464221baa47d3e4e9ae69.jpg)
 
 Najey yang berperan sebagai narator dan Reno akan berperan sebagai anjing yang suka mengejek kucing yang sebatang kara ini.
 
