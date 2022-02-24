@@ -36,7 +36,11 @@ Jian berlari menuju mobil Sean.
 
 Tangan Sean masih setia di pinggang Jian selama Jian bercerita.
 
+![peluk jian](https://github.com/daisywrote/SEAN-JIAN-AU-UNIVERSE/blob/11b98d16ce970d846a1221bc469dfe010b8e61c9/574d27b02b8aab72c0413518355a452c.jpg)
+
 Sean yang gemas melihat Jian bercerita dan membuat bibir Jian dimaju-majukan akhirnya Sean mengecup bibir Jian. 
+
+![kiss]()
 
 "ihh om Sean kalau ada yang lihat bagaimana" ucap Jian malu menyembunyikan wajahnya diceruk leher Sean.
 
@@ -67,6 +71,8 @@ keduanya memakan makanan yang sudah bi Inah siapkan untuk makan malam. Setelah m
 "Jian mau mandi dulu nanti Jian ke kamar om Sean okeii" ucap Jian kini berlalu meninggalkan Sean di ruang tamu sebelum Sean menuju kamarnya sendiri.
 
 Selesai mandi Jian sudah menggunakan kaos hitam dan celana kain sepaha tidak lupa memakai bando kucing sesuai request Sean tadi sore.
+
+![cosplay cat]()
 
 Jian melangkahkan kakinya menuju kamar Sean.
 
