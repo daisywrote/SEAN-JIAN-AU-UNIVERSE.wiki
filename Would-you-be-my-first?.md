@@ -12,6 +12,8 @@ Kehidupan kucing kecil yang malang itu adalah judul lakon minggu ini.
 
 Jian yang diamanahi berperan sebagai kucing sudah mengenakan bando kucing.
 
+poto(bntr)
+
 Najey yang berperan sebagai narator dan Reno akan berperan sebagai anjing yang suka mengejek kucing yang sebatang kara ini.
 
 Cerita terus dibacakan oleh Najey dengan Jian dan Reno sebagai peraga.
