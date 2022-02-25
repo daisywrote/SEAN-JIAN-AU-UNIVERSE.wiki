@@ -185,7 +185,9 @@ bibir membengkak ulah Sean, banyak kissmark di leher dan dada, nipple memerah ka
 
 Jian berusaha menutupi area intimnya setelah semua pakaiannya di tanggalkan dari tubuhnya.
 
-"om Sean, Jian.. Jian malu" tunduk Sean.
+"om Sean, Jian.. Jian malu" tunduk Jian.
+
+Sial melihat Jian tanpa sehelai benang pun membuatnya menegang.
 
 "Hei kitten kenapa harus malu sama saya" ucap Sean mengecup pipi Jian.
 
