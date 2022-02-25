@@ -104,11 +104,11 @@ Kalian tahu kan makna mau makan ramyeon disini.
 
 Jian yang awalnya tengkurap kini duduk dan naik keatas tubuh Sean. 
 
-"Jian engga goda om Sean, Jian beneran mau makan ramyeon" ucap Jian menatap Sean cemberut
+"ketahuan ya? Jian belajar dari drama" ucap Jian menatap Sean cemberut
 
-Engga goda tapi duduk sedikit bergerak gelisah di atas badan Sean itu maksudnya apa pikir Sean. 
+Jian duduk diatas tubuh berbaring Sean sedikit bergerak gelisah di atas badan Sean ini maksudnya apa pikir Sean. Jian beneran lagi godain dia pikir Sean
 
-"Kitten jangan nakal" ucap Sean memegang pinggang Jian.
+"Kitten jangan nakal" ucap Sean memegang pinggang Jian agak Jian tidak bergerak lagi.
 
 "om Sean katanya kalau melakukan itu apalagi dengan orang yang di suka itu enak? emang beneran?" tanya Jian penasaran
 
@@ -390,6 +390,22 @@ Gina kaget bingung mau menanggapi apa.
 
 "langsung ke ruang kerja tanpa nambah jatah ya Sean" ucap Gina menatap Sean
 
+Sean membantu Jian memasang pakaiannya lengkap, Jian sepagi ini saja sudah cantik. 
+
+Ingin cepat menikah dengan Jian mau bangun tidur langsung lihat wajah Jian itu yang ada di benak Sean..
+
+"cup.." Sean mengecup pipi Jian.
+
+"sayang sakit ya?" belai Sean pada pipi Jian
+
+"saya gendong saya ya" kecup Sean lagi pada bibir Jian.
+
+"om Sean ih baru bangun jangan cium bibir Jian, Jian belum mandi" keluh Jian
+
+"iya iya bayi" ayo kita ke bawah.
+
+Jian sudah merentangkan tangannya untuk memudahkan Sean menggendongnya.
+
 ——————————
 
 Sean dan Jian kini sudah berada di sofa ruang kerja Sean tentu bersama bunda.
@@ -398,47 +414,75 @@ Jian digendong oleh Sean bridal style mengingat bokong Jian masih sakit karena p
 
 "Jian kamu semalam ngapain sama Sean?" tanya Gina pada Jian lembut, Gina tau Jian akan jujur
 
-"Jian pengen rasain dimasukin om Sean, Jian dengar rasanya enak jadi Jian penasaran. terus Jian minta om Sean ngesex sama Jian" jelas Jian.
+"Jian pengen rasain dimasukin om Sean bunda, Jian dengar rasanya enak jadi Jian penasaran. terus Jian minta om Sean lakuin itu sama Jian" jelas Jian.
 
-Gina terkejut dia kira anaknya lah yang memaksa Jian melakukan itu duluan eh malah Jian.
+Gina terkejut dia kira anaknya lah yang memaksa Jian melakukan itu duluan eh malah Jian yang merayu Sean.
 
 "bunda, maafin Sean. Sean ga bisa jagain Jian. harusnya Sean tahan aja semalam tapi Sean malah gempur Jian habis-habisan" ucap Sean merasa bersalah dan berlutut di hadapan bundanya.
 
-"Tapi Sean engga menyesal, semalam itu benar-benar pengalaman terbaik yang Sean rasakan bunda. Sean siap tanggung jawab kalau benih yang Sean tanam jadi di perut Jian, Sean juga kan bakalan nikah sama Jian 2 minggu lagi setelah proses wisuda Jian selesai" ucap Sean yakin
+"Tapi Sean engga menyesal, semalam itu benar-benar pengalaman terbaik yang Sean rasakan bunda. Sean siap tanggung jawab kalau benih yang Sean tanam jadi di perut Jian, Sean juga kan bakalan nikah sama Jian 2 minggu lagi setelah proses wisuda Jian selesai. Tolong maafkan Sean, Sean bakalan jagain Jian sebaik mungkin sampai tua nanti" ucap Sean yakin
 
-"iya sih nikahnya 2 minggu lagi ini mah kamu ngeDP namanya" cibir Gina dalam hati.
+"iya sih nikahnya 2 minggu lagi ini mah kamu ngeDP namanya Sean" cibir Gina dalam hati.
 
 "jadi kamu keluarin di dalam?" tanya Gina memastikan
 
 Keduanya menganggung.. ya mungkin Jina sebentar lagi akan memiliki cucu jika ternyata ini masa subur Jian
 
-"Bunda Jian salah ya minta itu sama mas Sean? maafin Jian ya. tapi Jian suka yang semalam enak bunda" ucap Jian
+"Bunda Jian salah ya minta itu sama mas Sean? maafin Jian ya Jian penasaran dan malah godain om Sean. tapi Jian suka yang semalam om Sean lakuin ke Jian enak bunda" ucap Jian
 
 Gina sudah ga habis pikir dengan anak dan tunangan anaknya ini. yang satu ga tahan nafsu yang satu polos banget. 
 
-"bunda maafin Jian. tapi Jian ga bohong emang enak Jian suka hikss" tangis Jian karena merasa bersalah pada bunda.
+"bunda maafin Jian. tapi Jian ga bohong emang enak Jian suka hikss maafin kalau Jian nakal" tangis Jian karena merasa bersalah pada bunda.
 
-"hei sayang, jangan nangis bunda tidak apa-apa hanya terkejut. sebenarnya hal yang Jian dan Sean lakukan itu di lakukan pasangan yang sudah ada dalam ikatan pernikahan. tapi karena sudah terlanjur mau bagaimana lagi bunda ga marah. sakit banget ya sayang sampai di gendong kayak tadi? sean perlakuin Jian baik engga semalam?" tanya Gina sambil mengisap air mata Jian
+"hei sayang, jangan nangis bunda tidak apa-apa hanya terkejut. sebenarnya hal yang Jian dan Sean lakukan itu hanya di lakukan pasangan yang sudah ada dalam ikatan pernikahan. tapi karena sudah terlanjur mau bagaimana lagi bunda ga marah. sakit banget ya sayang? sean perlakuin Jian baik engga semalam?" tanya Gina sambil mengisap air mata Jian
 
-"oh berarti Jian boleh minta lagi 2 minggu kedepan ya. Jian kira boleh-boleh saja soalnya Jian denger dari kak Jero dan Kak Migu saat mereka melakukannya di ruangan kak Miguel. iya bunda ini sakit, sangat sakit kata om Sean karena pertama kali makanya gitu. tapi om Sean lembut banget, om Sean juga yang bersihin badan adek semalam padahal adek udah ngantuk" tutup Jian
+"oh berarti Jian ga boleh gitu lagi sama om Sean boleh minta lagi kalau sudah menikah ya. Jian kira boleh-boleh saja soalnya Jian denger dari kak Jero dan Kak Migu saat mereka melakukannya di ruangan kak Miguel. iya bunda ini sakit, ini sangat sakit kata om Sean karena pertama kali makanya gitu. tapi om Sean lembut banget, om Sean juga yang bersihin badan adek semalam padahal adek udah ngantuk" tutup Jian
 
 Dasar Miguel dan Jerome mengotori otak anak bayi saja cibir bunda dalam hati.
 
 ini jadi ceritanya bayi yang udah mau buat bayi pikir Gina. 
 
-"ya sudah 2 minggu lagi juga kalian menikah ya udah terlanjur bikin anak duluan tapi gapapa, kalau Jian ngerasa ga enak badan bilang bunda ya" ucap Gina
+"ya sudah 2 minggu lagi juga kalian menikah ya udah terlanjur bikin anak duluan tapi gapapa, kalau Jian ngerasa ga enak badan, pusing atau mual-mual bilang bunda ya sayang" belai bunda pada pipi Jian
 
 kita ga akan tau setokcer apa sperma Sean. bisa saja Jian langsung hamil hanya dengan satu kali percobaan.
 
-"Ayo kita makan dulu bunda tadi bawakan, fitting baju nikahan kalian kita perginya besok saja ya Sean. kasihan Jian kesakitan" ujar Gina pada Sean dan Jian
+"Ayo kita makan dulu bunda tadi bawakan makanan dari rumah, fitting baju nikahan kalian kita perginya besok saja ya Sean. kasihan Jian butuh istirahat" ujar Gina pada Sean dan Jian
 
 "iya bunda, Sean juga ga tega kalau keluar hari ini Jian pasti masih sakit" kini Sean menimpali perkataan ibundanya.
 
+Sean berdiri dan mengangkat Jian kedalam gendongannya.
+
+Selama jalan menuju meja makan Sean sesekali mengecupi pipi gembul bayi kesayangannya ini.
+
+"bayi masih sakit ya?" tanya Sean
+
+"sakit sedikit tapi enggak papa, kan Jian sendiri yang minta sama om Sean" Jian meyakinkan Sean.
+
+"maafin saya ya, saya mainnya kasar ya?" tanya Sean lagi.
+
+Jian menggeleng lalu memeluk leher Sean "engga om Sean, Jian suka kok" bisik Jian.
+
+kini Sean yang tersipu karena ucapan Jian.
+
 "Kalian main berapa lama memangnya Jian?" tanya Gina penasaran
 
-"dari Jam 9 malam sampai jam 2 pagi" pernyataan Jian membuat bundanya paham. pantas saja Jian kesakitan.
+"dari Jam 9 malam sampai jam 2 pagi" pernyataan Jian membuat bundanya paham. pantas saja Jian kesakitan saat berjalan.
 
-Fin
+Sean, Jian dan bunda sudah dimeja makan. Sean kini menyuapi Jian makan, dia ingin memanjakan Jian karena Jian pasti kelelahan.
+
+padahal yang sakit bagian bawah Jian jadi sebenarnya kalau untuk makan Jian masih bisa menyuapkan sendok kemulutnya.
+
+"om Sean kalau nikah nanti terus punya dedek bayi, om Sean masih sayang Jian tidak?" tanya Jian
+
+Pertanyaan Jian sungguh membuat gemas Sean dan bundanya. Tentu Sean akan terus menyayangi bayinya dihadapannya, meski ditambah satu bayi lagi Jian tetap akan jadi bayi Sean.
+
+"saya akan sayang Jian dalam keadaan dan situasi apapun" tutur Sean yang setelahnya memberikan ciuman gemas pada pipi chubby Jian yang sedang mengunyah makanannya.
+
+Sean yang mendapatkan pertanyaan tadi jadi membayangkan Jian bersama bayi saja sudah membuat Sean tersenyum karena gemas.
+
+ketiganya melanjutkan makannya sambil berbincang sesekali membahas pernikahan Sean dan Jian
+
+Fin. <br>
 Daisy 💐
 
 
