@@ -4,7 +4,7 @@ ini kali pertama Jian ikut kegiatan ini karena di ajak oleh Najey.
 
 Najey memang selalu ikut kegiatan sosial atau pun amal seperti menjadi volunteer di panti dekat rumah kekasihnya.
 
-Najeysuka melalukan banyak kegiatan terutama berkaitan dengan anak-anak kecil seperti sekarang.
+Najey suka melalukan banyak kegiatan terutama berkaitan dengan anak-anak kecil seperti sekarang.
 
 kegiatan mereka bertiga hari ini benar-benar lancar. sampai usai makan siang mereka bertiga sudah menyiapkan diri untuk melakukan pentas kecil-kecilan. 
 
@@ -239,7 +239,7 @@ Bando kucing Jian masih terpasang dengan baik membuatnya terlihat seperti anak k
 
 Jari Sean ia lumuri dengan lube sebagai pelumas untuk ia dan Jian bercinta.
 
-Sean membuka kaki Jian lebih lebar  dan perlahan memasukkan satu jarinya kelubang anal Jian.
+Sean membuka kaki Jian lebih lebar menampilkan lubang Jian yang berkedut, Sean perlahan memasukkan satu jarinya kelubang anal Jian.
 
 "ahh.. sakit" desah Jian.
 
@@ -253,7 +253,12 @@ Ini pertama kali buat keduanya Sean harus bermain lembut agak tidak melukai bayi
 
 ditengah ciuman keduanya Sean kembali memasukkan dua jarinya kedalam anal Jian.
 
-Sean membuat gerakan menggunting untuk sedikit melebarkan anal Jian untuk aksesnya.
+sekarang ada tiga jari Sean didalam anal Jian.
+
+"OM SEAN SAKIT"
+jerit Jian merasa asing seperti ada yang mengganjal.
+
+Sean menggerakkan jarinya dan membuat gerakan menggunting untuk sedikit melebarkan anal Jian untuk aksesnya nanti.
 
 Sean juga menggerakkan kedua jarinya keluar dan masuk lubang anal Jian perlahan namun lama kelamaan temponya menjadi cepat.
 
@@ -263,11 +268,13 @@ Cairan putih Jian tumpah mengenai perut Sean dan dirinya.
 
 Nafas Jian terengah-engah akibat fingering yang di lakukan oleh Sean.
 
-"bagaimana kitten enak, hm?" tanya Sean pada Jian yang terlihat mata Jian sayu diselimuti nafsu dan sulit memproses dengan baik pertanyaan Sean.
+"bagaimana kitten enak, hm?" tanya Sean pada Jian yang terlihat berkabut matanya sayu diselimuti nafsu dan sulit memproses dengan baik pertanyaan Sean.
+
+Sean memberi elusan pada pipi Jian yang berkeringat.
 
 Jian hanya mengangguk karena benar saja memang ini enak, benar apa yang Jian dengar dari Jero waktu itu.
 
-setelah memainkan jarinya pada anal Jian kini penis Sean sudah ia gesekan didepan lubang anal Jian dan siap menghujam anal Jian.
+setelah memainkan jarinya pada anal Jian kini penis Sean sudah ia gesekan didepan lubang berkedut Jian dan siap menghujamnya.
 
 "kalau sakit, baby cakar saya saja" ucap Sean meyakinkan Jian.
 
@@ -275,13 +282,20 @@ Perlahan penis Sean mulai memasuki lubang anal Jian.
 
 "ahh.. om Sean sakit" pekik Jian sedikit memberi cakaran pada lengan Sean.
 
-"can you call me daddy while we doing this" ucap Sean pada kucing nakal di bawahnya
+"AHH lepasin om Sean"
+"keluarin sakit" Jian menitikkan air mata.
+
+Penis Sean terlalu besar untuk Jian rasanya tubuhnya terbelah dua.
+
+Sean mengecup bibir Jian untuk mengalihkan rasa sakit yang Jian rasa.
+
+"baby, can you call me daddy while we doing this" ucap Sean pada kucing nakal di bawahnya
 
 "mmphh yes Daddy Sean" desah Jian
 
 "terus desahkan nama saya baby" ucap Sean yang kemudian melumat bibir Jian untuk mengurangi sakit Jian.
 
-Sean kembali memasukkan penisnya hingga keseluruhan penis Sean sudah tertanam pada lubang anal Jian.
+Sean melanjutkan memasukkan penisnya hingga keseluruhan penis Sean sudah tertanam pada lubang anal Jian.
 
 "saya akan tunggu baby terbiasa baru saya gerakkan" ucap Sean sambil membelai wajah indah Jian.
 
@@ -293,53 +307,59 @@ Pinggul Sean bergerak pelan menghantam lubang anal Jian mencari titik manis Jian
 
 "Ahhh.. Baby sempit sekali ahh" Sean tidak kuat rasanya penisnya diremas oleh anal Jian.
 
+anal Jian terasa sangat pas pada ukuran penisnya, seperti penisnya memang tercipta untuk lubang Jian.
+
 "mmpphh Daddyhh mentok" desah Jian saat prostatnya ditumbuk oleh penis Sean.
 
 kini Jian hanya bisa mendesahkan nama Sean kenikmatan dibawah Sean.
 
-"aah.. Daddy Sean eungh.. aah— AHHH.." desahan Jian ditengah tubrukan yang bertubi Sean lakukan pada titik manisnya.
+"aah.. Daddy Sean eungh.. aah— AHHH.. faster daddyhh faster please.." desahan Jian ditengah tubrukan yang bertubi Sean lakukan pada titik manisnya.
 
-"enak kitten, hmm? ahh kamu sempit sekali" tanya Sean di atas Jian
+"enak kitten, hmm? ahh kamu sempit sekali" penis Jian dikocok oleh Sean sambil ia yang terus menubruk prostat Jian.
 
 gerakan keduanya menciptakan decitan Kasur Sean yang terus bergetar.
 
-"ahh.. AHHH emm" Jian tidak sanggup menjawab pertanyaan Sean karena kata yang keluar dikepala Jian hanya enak saja.
+"ahh.. AHHH emm" Jian tidak sanggup menjawab pertanyaan Sean karena kata yang ada dikepala Jian hanya enak saja.
 
-"baru digenjot pelan aja udah ga bisa mikir ya baby, apa lagi yang kasar" ucap Sean mengeluarkan dirty talknya.
+"baru digenjot gini aja udah ga bisa mikir ya baby, apalagi kalau disodok kasar" ucap Sean mengeluarkan dirty talknya.
 
 ucapan Sean membuat tubuh Jian semakin terangsang.
 
-sambil menggenjot tubuh Jian, Sean memainkan nipple Jian. Sean kini mengulum dan mengisap kencang dada Jian seolah bayi yang sedang menyusui.
+sambil menggenjot tubuh Jian, Sean memainkan nipple Jian. Sean kini mengulum dan mengisap kencang dada Jian seolah bayi yang sedang menyusu pada ibunya.
 
-"Hhngh.. ahh Daddy ini enak sekali, Daddyhh mentokin.. ahh enak.. kitten ahh.. sukaa" ucap Jian dibarengi desahan
+"Hhngh.. ahh Daddy ini enak sekali, Daddyhh mentokin Jian.. ahh enak.. kitten ahh.. sukaa" ucap Jian dibarengi desahan
 
 tangan Sean kini memilin dada Jian yang tidak terjamah oleh mulutnya untuk memberi rangsangan tambahan pada Jian
 
 "AHHHh.. mmphh Daddy Sean en.. akkhh enak banget" racau Jian yang masih terus di gempur Sean di bawah sana.
 
-"enak kitten? suka saya entot kayak gini? suka saya bikin mentok? mau saya bikin enak tiap hari? biar kelojotan enak" tanya Sean yang masih terus menggenjot penisnya kedalam lubang anal Jian.
+"enak kitten? suka saya entot kayak gini? suka saya bikin mentok? mau saya bikin enak tiap hari? biar kelojotan enak" tanya Sean yang masih terus menggenjot penisnya dengan tempo cepat kedalam lubang anal Jian.
 
-"eungh.. ahh Mau.. baby mau tiap ahh.. hari diginiin Daddy Sean" racau Jian sambil menggeleng kenikmatan.
+"eungh.. ahh Mau.. baby mau tiap ahh.. hari diginiin Daddy Sean" racau Jian sambil mengangguk kenikmatan.
 
-"Jian Felicio udah jadi milik Arsean Sepenuhnya.. aahh enak banget lobang kamu kitten sempit.. saya jadi mau tiap hari kayak gini" ucap Sean masih terus mengeluar masukkan penisnya.
+"Jiandra Felicio udah jadi milik Arsean Sepenuhnya.. aahh bukan nama kitten sudah jadi Jiandra Dominic kamu milik saya aahh enak banget lobang kamu kitten sempit.. saya jadi mau tiap hari kayak gini" ucap Sean masih terus mengeluar masukkan penisnya.
 
 "aahh Jian mau kayak gini terus ahh.. enak.. Daddy pakai Jian terus Hnghh ahh.. Jian suka" racau Jian.
 
-"ahh jangan diketatin baby.. ahh penis saya rasanya sedang diperas" ucap Jian
+"ahh jangan diketatin baby.. ahh penis saya rasanya sedang diperas" ucap Sean
 
-"Bayi kenapa kamu enak sekali.. ahh.. Jian punya saya.. cuma saya yang bisa masukin Jian gini, cuma saya yang boleh bikin Jian mendesah keenakan" ucap Sean
+"Bayi kenapa kamu enak sekali.. lubang kamu ketat sekali ahh.. Jian punya saya.. cuma saya yang bisa masukin Jian gini, cuma saya yang boleh bikin Jian mendesah keenakan" ucap Sean
 
 "aahh iya! iya! Jian punya Daddy Sean. Jian ahhh Jian cuma angghh boleh dipakai Daddy ngghh" ucap Jian terengah-engah.
 
-"bayi suka diginiin kan? kitten mau saya buat hamil? haa? mau saya bikin ada anaknya diperut bayi?" tanya Sean sambil menghujam lebih dalam lubang anal Jian.
+"bayi suka diginiin kan? kitten mau saya buat hamil? haa? mau saya bikin ada anaknya diperut kitten?" tanya Sean sambil menghujam lebih dalam lubang anal Jian sambil memainkan nipple Jian.
 
-"aahh iyaa Jian suka. ahh Jian.. Jian mau hamil anak Daddy Sean ahh" racau Jian yang sudah sangat berantakan dibawah Sean.
+"aahh iyaa Jian suka. ahh Jian.. Jian mau hamil anak Daddy Sean ahh" racau Jian yang sudah terlihat seperti kucing yang tak berdaya dibawah kendali tuannya.
+
+Jian terlihat sangat berantakan
 
 "Daddy Sean.. eung Jian.. Jian mau keluar" ujar Jian.
 
-"Tunggu saya kitten, saya juga mau cum, kita keluarin bersama ya Jian" genjotan Sean semakin dalam dan dengan tempo cepat.
+"Tunggu saya kitten, jangan keluar dulu kucing nakal. saya juga mau cum, kita keluarin bersama ya baby" genjotan Sean semakin dalam dan dengan tempo cepat.
 
-"saya keluarin didalam ya cantik?" tanya Sean.
+penis Sean berkedut siap mengeluarkan spermanya
+
+"saya keluarin didalam ya cantik? biar kitten bisa hamil anak saya"
 
 "ahhh iya ahh keluarin didalam Jian Daddyy.. Nghh Jian mau hamil anak Daddy" kata Jian.
 
@@ -348,11 +368,15 @@ Tempo genjotan Sean semakin cepat hingga..
 Crot.. Crot.. 
 Sean dan Jian melakukan pelepasan bersamaan.
 
-Sean dan Jian melakukannya beberapa ronde dan berbagai posisi.
+Sean dan Jian melakukannya beberapa ronde lagi dan berbagai posisi.
 
 Jian paling suka posisi uke on top, karena penis Sean akan lebih dalam tertanam pada analnya dan selalu berhasil menubruk sweet spotnya Jian dan membuatnya mendesah keenakan.
 
 mereka berdua melakukannya sampai pukul 2 subuh hari.
+
+"Jian udah capek, mau bobok" Jian mendusel di dada Sean.
+
+"Jian tidur aja dulu nanti saya yang bersihkan badan Jian"
 
 Jian yang sudah kelelahan akhirnya tidur dan Sean yang membersihkan tubuh Jian.
 
@@ -398,19 +422,23 @@ Ingin cepat menikah dengan Jian mau bangun tidur langsung lihat wajah Jian itu y
 
 "sayang sakit ya?" belai Sean pada pipi Jian
 
-"saya gendong saya ya" kecup Sean lagi pada bibir Jian.
+"saya gendong saja ya" kecup Sean lagi pada bibir Jian.
 
 "om Sean ih baru bangun jangan cium bibir Jian, Jian belum mandi" keluh Jian
 
-"iya iya bayi" ayo kita ke bawah.
+"iya iya bayi ayo kita ke bawah." kecup Sean sekali lagi
 
-Jian sudah merentangkan tangannya untuk memudahkan Sean menggendongnya.
+"ihh usil banget sih"
+
+Jian digendong Sean menuju ruang kerjanya, untuk menemui bunda Gina.
 
 ——————————
 
 Sean dan Jian kini sudah berada di sofa ruang kerja Sean tentu bersama bunda.
 
-Jian digendong oleh Sean bridal style mengingat bokong Jian masih sakit karena pergumulan panas semalam dikamar Sean.
+Jian digendong oleh Sean bridal style mengingat bokong Jian masih sakit karena pergumulan panas semalam dikamar Sean. Jian kini dipangku oleh Sean menghadap bunda Gina.
+
+tangan Sean sudah melingkar dipinggang Jian
 
 "Jian kamu semalam ngapain sama Sean?" tanya Gina pada Jian lembut, Gina tau Jian akan jujur
 
@@ -418,7 +446,7 @@ Jian digendong oleh Sean bridal style mengingat bokong Jian masih sakit karena p
 
 Gina terkejut dia kira anaknya lah yang memaksa Jian melakukan itu duluan eh malah Jian yang merayu Sean.
 
-"bunda, maafin Sean. Sean ga bisa jagain Jian. harusnya Sean tahan aja semalam tapi Sean malah gempur Jian habis-habisan" ucap Sean merasa bersalah dan berlutut di hadapan bundanya.
+"bunda, maafin Sean. Sean ga bisa jagain Jian. harusnya Sean tahan aja semalam tapi Sean malah gempur Jian habis-habisan" ucap Sean merasa bersalah.
 
 "Tapi Sean engga menyesal, semalam itu benar-benar pengalaman terbaik yang Sean rasakan bunda. Sean siap tanggung jawab kalau benih yang Sean tanam jadi di perut Jian, Sean juga kan bakalan nikah sama Jian 2 minggu lagi setelah proses wisuda Jian selesai. Tolong maafkan Sean, Sean bakalan jagain Jian sebaik mungkin sampai tua nanti" ucap Sean yakin
 
@@ -432,15 +460,24 @@ Keduanya menganggung.. ya mungkin Jina sebentar lagi akan memiliki cucu jika ter
 
 Gina sudah ga habis pikir dengan anak dan tunangan anaknya ini. yang satu ga tahan nafsu yang satu polos banget. 
 
-"bunda maafin Jian. tapi Jian ga bohong emang enak Jian suka hikss maafin kalau Jian nakal" tangis Jian karena merasa bersalah pada bunda.
+"bunda maafin Jian. tapi Jian ga bohong Jian suka hikss maafin kalau Jian nakal" tangis Jian karena merasa bersalah pada bunda.
 
-"hei sayang, jangan nangis bunda tidak apa-apa hanya terkejut. sebenarnya hal yang Jian dan Sean lakukan itu hanya di lakukan pasangan yang sudah ada dalam ikatan pernikahan. tapi karena sudah terlanjur mau bagaimana lagi bunda ga marah. sakit banget ya sayang? sean perlakuin Jian baik engga semalam?" tanya Gina sambil mengisap air mata Jian
+"hei sayang, jangan nangis bunda tidak apa-apa hanya terkejut. sebenarnya hal yang Jian dan Sean lakukan itu hanya di lakukan pasangan yang sudah ada dalam ikatan pernikahan. tapi karena sudah terlanjur mau bagaimana lagi bunda ga marah" tanya Gina sambil mengisap air mata Jian
 
-"oh berarti Jian ga boleh gitu lagi sama om Sean boleh minta lagi kalau sudah menikah ya. Jian kira boleh-boleh saja soalnya Jian denger dari kak Jero dan Kak Migu saat mereka melakukannya di ruangan kak Miguel. iya bunda ini sakit, ini sangat sakit kata om Sean karena pertama kali makanya gitu. tapi om Sean lembut banget, om Sean juga yang bersihin badan adek semalam padahal adek udah ngantuk" tutup Jian
+"oh berarti Jian ga boleh gitu lagi sama om Sean padahal Jian mau minta lagi"
 
-Dasar Miguel dan Jerome mengotori otak anak bayi saja cibir bunda dalam hati.
+"boleh minta lagi kalau sudah menikah ya." bunda menimpali
 
-ini jadi ceritanya bayi yang udah mau buat bayi pikir Gina. 
+Jian kira boleh-boleh saja soalnya Jian denger dari kak Jero dan Kak Migu saat mereka melakukannya di ruangan kak Miguel."
+
+Dasar Miguel dan Jerome mengotori otak anak bayi saja cibir bunda dalam hati
+
+"sakit banget ya sayang? Sean perlakuin Jian baik engga semalam?"
+
+iya bunda ini sakit, ini sangat sakit kata om Sean karena pertama kali makanya gitu. tapi om Sean lembut banget, om Sean juga yang bersihin badan adek semalam padahal adek udah ngantuk" tutup Jian
+
+
+ini jadi melihat bayi yang udah mau buat bayi pikir Gina. 
 
 "ya sudah 2 minggu lagi juga kalian menikah ya udah terlanjur bikin anak duluan tapi gapapa, kalau Jian ngerasa ga enak badan, pusing atau mual-mual bilang bunda ya sayang" belai bunda pada pipi Jian
 
@@ -460,7 +497,7 @@ Selama jalan menuju meja makan Sean sesekali mengecupi pipi gembul bayi kesayang
 
 "maafin saya ya, saya mainnya kasar ya?" tanya Sean lagi.
 
-Jian menggeleng lalu memeluk leher Sean "engga om Sean, Jian suka kok" bisik Jian.
+Jian menggeleng lalu memeluk leher Sean "engga om Sean, Jian suka kok. punya om Sean gede dan pas didalam Jian" bisik Jian.
 
 kini Sean yang tersipu karena ucapan Jian.
 
@@ -468,7 +505,7 @@ kini Sean yang tersipu karena ucapan Jian.
 
 "dari Jam 9 malam sampai jam 2 pagi" pernyataan Jian membuat bundanya paham. pantas saja Jian kesakitan saat berjalan.
 
-Sean, Jian dan bunda sudah dimeja makan. Sean kini menyuapi Jian makan, dia ingin memanjakan Jian karena Jian pasti kelelahan.
+Sean, Jian dan bunda sudah dimeja makan. Sean kini menyuapi Jian makan.
 
 padahal yang sakit bagian bawah Jian jadi sebenarnya kalau untuk makan Jian masih bisa menyuapkan sendok kemulutnya.
 
@@ -476,7 +513,7 @@ padahal yang sakit bagian bawah Jian jadi sebenarnya kalau untuk makan Jian masi
 
 Pertanyaan Jian sungguh membuat gemas Sean dan bundanya. Tentu Sean akan terus menyayangi bayinya dihadapannya, meski ditambah satu bayi lagi Jian tetap akan jadi bayi Sean.
 
-"saya akan sayang Jian dalam keadaan dan situasi apapun" tutur Sean yang setelahnya memberikan ciuman gemas pada pipi chubby Jian yang sedang mengunyah makanannya.
+"saya akan sayang Jian dalam keadaan dan situasi apapun, saya jadi punya dua bayi nanti" tutur Sean yang setelahnya memberikan ciuman gemas pada pipi chubby Jian yang sedang mengunyah makanannya.
 
 Sean yang mendapatkan pertanyaan tadi jadi membayangkan Jian bersama bayi saja sudah membuat Sean tersenyum karena gemas.
 
