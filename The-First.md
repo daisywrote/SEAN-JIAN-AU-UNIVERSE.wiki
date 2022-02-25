@@ -86,11 +86,11 @@ Jian yang masih berdiri didepan pintu kamar Sean dipandangi Sean dan melihat set
 
 Wajah manis, hidung mancung, bibir memerah alami, pipi yang merona dengan bando kuping kucing perpaduan yang sangat manis dan membuat Sean gemas.
 
-Selain manis malam ini Jian juga sangat sexy, lihatnya anak laki-laki di hadapan Sean sedang menggunakan kaos hitam kebesaran dengan celana pendek sepaha Jian dan celana ini tidak terlalu kelihatan seolah Jian hanya pakai atasan saja.
+Selain manis malam ini Jian juga sangat sexy, lihatnya anak laki-laki di hadapan Sean sedang menggunakan kaos putih kebesaran dengan celana pendek sepaha Jian dan celana ini tidak terlalu kelihatan seolah Jian hanya pakai atasan saja.
 
 Jian kini naik kekasur Sean, Manis sekali Jian malam ini dengan bando kuping kucing dikepalanya.
 
-Jian masuk keselimut yang saya dengan Sean. Jian memeluk Sean dan menaruh dagunya di perut Sean.
+Jian masuk keselimut yang sama dengan Sean. Jian memeluk Sean dan menaruh dagunya di perut Sean.
 
 "kenapa kitten?" tanya Sean menanyai kucing kecilnya ini.
 
